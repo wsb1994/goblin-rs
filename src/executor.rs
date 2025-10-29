@@ -282,8 +282,6 @@ mod tests {
     use super::*;
     use crate::script::{Script, ScriptConfig};
     use std::path::PathBuf;
-    use tempfile::TempDir;
-    use tokio_test;
 
     #[tokio::test]
     async fn test_mock_executor() {

@@ -2,8 +2,16 @@
 name = "goblin-engine"
 version = "0.1.0"
 edition = "2021"
-description = "A workflow engine for executing scripts in a planned sequence"
-authors = ["Your Name <your.email@example.com>"]
+description = "A high-performance async workflow engine for executing scripts in planned sequences with dependency resolution"
+authors = ["William Spicer <williamspicer9@gmail.com>"]
+license = "MIT"
+repository = "https://github.com/wsb1994/goblin-rs"
+homepage = "https://github.com/wsb1994/goblin-rs"
+documentation = "https://docs.rs/goblin-engine"
+readme = "README.md"
+keywords = ["workflow", "orchestration", "async", "automation", "scripting"]
+categories = ["command-line-utilities", "asynchronous", "development-tools"]
+rust-version = "1.70"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
